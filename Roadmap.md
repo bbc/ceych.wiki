@@ -1,4 +1,4 @@
-## Version 3 
+## Version 4 
 ### Enhancements 
 - [ ] Drop support for callbacks. Switch to async/await (or promises where required)
 - [ ] Add build status, test coverage and download stats
